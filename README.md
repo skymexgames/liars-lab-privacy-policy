@@ -1,2 +1,2 @@
-# toonex-battleground-privacy-policy
-Official Privacy Policy for Toonex BattleGround by Skymex Games
+# liars_lab-privacy-policy
+Official Privacy Policy for Liar's Lab by Skymex Games
